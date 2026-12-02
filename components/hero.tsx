@@ -41,7 +41,7 @@ export default function Hero() {
             <a href="#contact">Get in Touch</a>
           </Button>
           <Button variant="outline" asChild className="text-black hover:text-white">
-            <a href="/resume.pdf" download>
+            <a href="/resume.pdf" download="Alberto Rosas Resume.pdf">
               <Download className="mr-2 h-4 w-4" /> Download Resume
             </a>
           </Button>

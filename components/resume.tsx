@@ -119,7 +119,7 @@ export default function Resume() {
           {/* Download Button */}
           <div className="text-center">
             <Button asChild size="lg">
-              <a href="/resume.pdf" download>
+              <a href="/resume.pdf" download="Alberto Rosas Resume.pdf">
                 <Download className="mr-2 h-4 w-4" /> Download Full Resume
               </a>
             </Button>
