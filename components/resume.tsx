@@ -33,32 +33,43 @@ export default function Resume() {
           <div className="mb-8">
             <h3 className="text-2xl font-semibold mb-4 text-gray-900">Experience</h3>
 
-            {/* Cisco Position */}
+            {/* AWS Position */}
             <div className="mb-6 border-l-4 border-blue-500 pl-4">
-              <div className="flex justify-between items-start mb-2">
+              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 mb-2">
                 <div>
-                  <h4 className="text-xl font-medium text-gray-900">Technical Intern I</h4>
-                  <p className="text-lg text-gray-700 font-medium">Cisco</p>
+                  <h4 className="text-xl font-medium text-gray-900">Cloud Hardware Development Engineer</h4>
+                  <p className="text-lg text-gray-700 font-medium">Amazon (AWS)</p>
                 </div>
-                <div className="text-right">
-                  <p className="text-gray-600">San Jose, CA</p>
-                  <p className="text-gray-600">May 2025 - Present</p>
+                <div className="sm:text-right">
+                  <p className="text-gray-600">Cupertino, CA</p>
+                  <p className="text-gray-600">October 2025 - Present</p>
                 </div>
               </div>
-              <ul className="list-disc list-inside mt-2 space-y-1 text-gray-700">
-                <li>
-                  Interfaced with embedded systems and performed system-level diagnostics using Linux CLI and test
-                  equipment.
-                </li>
-                <li>
-                  Automated environmental testing and data workflows with scripting to improve repeatability and reduce
-                  human error.
-                </li>
-                <li>
-                  Performed calibration and validation of hardware prototypes through signal tracing, EEPROM
-                  programming, and power sequencing.
-                </li>
-                <li>Interpreted schematics to debug faults, execute solder rework, and restore PCB functionality.</li>
+              <ul className="list-disc list-outside ml-5 mt-2 space-y-1 text-gray-700">
+                <li>Owned end-to-end PCBA development across the NPI lifecycle in an ODM model, coordinating engineering deliverables, evaluating second-source components, and driving board readiness through development milestones.</li>
+                <li>Reviewed schematics and block diagrams, assessing component selection, signal routing, and data paths across PCIe, Ethernet, SPI, UART, and I2C interfaces.</li>
+                <li>Assessed PCB stackup designs and power sequencing during hardware design reviews.</li>
+                <li>Standardized the PCBA Operational Readiness Review process, documenting ownership, escalation paths, approval responsibilities, and tape-out criteria in a centralized team wiki.</li>
+                <li>Developed a hardware service runbook for a new 2U server platform, documenting architecture, FRU replacement procedures, cabling, and connector references in collaboration with the ODM.</li>
+                <li>Used AI tools and agents to support hardware design reviews, accelerate failed-host triage, and automate ORR Jira ticket creation.</li>
+              </ul>
+            </div>
+
+            {/* Cisco Position */}
+            <div className="mb-6 border-l-4 border-blue-500 pl-4">
+              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 mb-2">
+                <div>
+                  <h4 className="text-xl font-medium text-gray-900">Technical Intern I</h4>
+                  <p className="text-lg text-gray-700 font-medium">Cisco Systems</p>
+                </div>
+                <div className="sm:text-right">
+                  <p className="text-gray-600">San Jose, CA</p>
+                  <p className="text-gray-600">May 2025 - September 2025</p>
+                </div>
+              </div>
+              <ul className="list-disc list-outside ml-5 mt-2 space-y-1 text-gray-700">
+                <li>Executed PCB bring-up and rework of mezzanine prototype boards for an Enterprise Firewall System, performing impedance checks, retimer power sequencing, reset validation, EEPROM programming, signal tracing, and DMM measurements.</li>
+                <li>Developed Python scripts to automate EDVT procedures while supporting environmental testing, Thermotron connectivity, and Linux-based hardware troubleshooting.</li>
               </ul>
             </div>
 

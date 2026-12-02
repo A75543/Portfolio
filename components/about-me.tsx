@@ -5,9 +5,9 @@ export default function AboutMe() {
         <h2 className="text-3xl font-bold text-center mb-8">About Me</h2>
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-lg text-gray-700 leading-relaxed">
-            Computer Engineering graduate with hands-on experience in system troubleshooting, automation, and electrical
-            diagnostics. Background in leadership, data analysis, and optimizing hardware performance in real-time
-            environments.
+            Hardware engineer with experience owning end-to-end PCBA development across the NPI lifecycle. I enjoy
+            contributing to hardware design decisions, validating and troubleshooting board-level systems, and expanding
+            my work into system-level design and architecture.
           </p>
         </div>
       </div>

@@ -1,28 +1,20 @@
 export default function Skills() {
   const skillCategories = [
     {
-      category: "Hardware & Electronics",
-      skills: [
-        "PCB Debugging",
-        "System Calibration",
-        "Electrical Schematics",
-        "Oscilloscope",
-        "Motor Control Theory",
-        "EEPROM Programming",
-        "Signal Tracing",
-      ],
+      category: "Hardware Design",
+      skills: ["PCB Design", "Digital Circuit Design", "VLSI Layout", "PCB Stackup Review", "Component Datasheet Analysis", "Power Sequencing"],
     },
     {
       category: "Programming & Development",
-      skills: ["Python", "C/C++", "Verilog/VHDL", "Linux", "Automation Scripting", "Embedded Systems"],
+      skills: ["C/C++", "Python", "Verilog/VHDL", "Linux", "Microcontroller Programming", "Embedded Systems"],
     },
     {
-      category: "System & Network",
-      skills: ["Troubleshooting", "Network Protocols", "System Diagnostics", "Linux CLI", "Power Sequencing"],
+      category: "Hardware Validation",
+      skills: ["Digital and Analog Circuit Debugging", "PCB Bring-up", "Oscilloscope", "Logic Analyzer", "Signal Tracing", "Environmental Testing"],
     },
     {
-      category: "Data & Analysis",
-      skills: ["Data Analysis", "Microsoft Office", "Scientific Workflows", "Test Equipment", "Environmental Testing"],
+      category: "Tools & Interfaces",
+      skills: ["Cadence Allegro", "Autodesk Fusion 360", "PCIe", "Ethernet", "SPI", "UART", "I2C"],
     },
   ]
 
