@@ -26,7 +26,7 @@ export default function Projects() {
       id: 3,
       title: "Environmental and Personal Information Processor",
       description:
-        "Led the design and implementation of a smartwatch with environmental sensors using the ATmega2560. Developed real-time data acquisition and communication firmware in C. Optimized power consumption to enhance energy efficiency and battery life.",
+        "Designed a custom embedded smartwatch, developing schematics and PCB layouts to improve integration, reduce board size, and lower BOM cost. Validated the board and developed C firmware for the ATmega2560 to integrate environmental, GPS, and biometric sensors, with power budgets across 3.3V and 5V rails.",
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/EPIP_layout-itjDDZhYsARPoJYzqufsziJzzEqx60.png",
       github: "https://github.com/A75543/Environmental-and-Personal-Information-Processor",
     },

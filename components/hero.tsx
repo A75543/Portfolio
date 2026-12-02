@@ -15,7 +15,7 @@ export default function Hero() {
           priority
         />
         <h1 className="text-4xl font-bold mb-2">Alberto Rosas</h1>
-        <p className="text-xl mb-4">Computer Engineering Student</p>
+        <p className="text-xl mb-4">Cloud Hardware Development Engineer</p>
 
         {/* Social Links */}
         <div className="flex justify-center space-x-4 mb-8">
