@@ -10,7 +10,7 @@ export default function Contact() {
           </p>
 
           <p className="text-lg font-semibold">Phone Number:</p>
-          <p className="text-gray-700"><a href="tel:+15109259997">(510) 925-9997</a></p>
+          <p className="text-gray-700"><a href="tel:+15104704452">(510) 470-4452</a></p>
         </div>
       </div>
     </section>
